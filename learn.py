@@ -666,5 +666,66 @@ grade = 87
 
 # !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! #
 
+# import math
+# math.ceil
 
+# from math import *
+# ceil
+
+# import math as amir
+# amir.ceil
+
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! #
+
+# x = 647466464
+# print(id(x))
+# # 129280858002416
+
+# def cube(num):
+#     print("ID(number) :", id(num))
+#     return num ** 3
+
+# print(cube(3))
+
+# # ID(number) : 11370096
+# # 27
+
+# x = 12
+# y = 2
+# def cube(number):
+#     print("Num Is x :", number is x)
+#     return number ** 3
+# print(cube(y))
+
+# # Num Is x : False
+# # 8
+
+# def cube(num):
+#     print("Th First ID Number :", id(num))
+#     num **= 3
+#     print("Th Second ID Number :", id(num))
+#     return num
+
+# print(cube(50))
+
+# # Th First ID Number : 11371600
+# # Th Second ID Number : 125139908547856
+# # 125000
+
+
+# x = int(input())
+
+# def factorial(num):
+#     if num <= 1:
+#         return 1
+#     return num * factorial(num - 1)
+
+# for i in range (x+1):
+#     print(f'{i}! = {factorial(i)}')
+    
+# # 0! = 1
+# # 1! = 1
+# # 2! = 2
+
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! #
 
