@@ -729,3 +729,68 @@ grade = 87
 
 # !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! #
 
+# import statistics
+# import math
+
+# print(statistics.pvariance([1,5,6,3,4,2,5,3,1,2])) #2.76
+
+# print(statistics.pstdev([1,5,6,3,4,2,5,3,1,2])) #1.6613247725836149
+
+# print(math.sqrt(statistics.pvariance([1,5,6,3,4,2,5,3,1,2]))) #1.6613247725836149
+
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! #
+
+# x = [-45, 6, 0, 72, 1543]
+# print(x[0])
+
+# a = ['Mary', 12, 20.255526265]
+# print(len(a))
+# print(a[-1])
+
+# b = 3
+# c = -2
+# x[b+c] = 5618189489989
+# print(x[b+c],x)
+
+# v = 'test'
+# print(v[0])
+
+# a_list = []
+# for num in range(1, 6):
+#     a_list += [num]
+# print(a_list)
+
+# letters = []
+# letters += 'Python'
+# print(letters)
+
+# list_a = [10, 20, 30]
+# list_b = [40, 50]
+# list_c = list_a + list_b
+# for i in range(len(list_c)):
+#     print(f'{i+1}: {list_c[i]}')
+
+# a = [1, 2, 3]
+# b = [1, 2, 3, 4]
+# print(a == b)
+
+# ???????????????????????????????????????? #
+
+# x = ()
+# print(x, len(x))
+
+# name = ('ali', 'hasan', 'hossein', )
+# print(type(name))
+
+# name += ('amir', )
+# print(name)
+
+# numbers1 = [1, 2, 3]
+# numbers1 += (4, 5, )
+# print(numbers1)
+
+# x = (1 ,2, 3, [4, 5, 6])
+# x[3][1] = 45689649889
+# print(x)
+
+# ???????????????????????????????????????? #
